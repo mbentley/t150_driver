@@ -3,7 +3,7 @@
 ## What Was Done
 
 ### 1. Modified hid-t150 Driver
-**Location:** `/home/mbentley/git/scarburato/t150_driver/`
+**Location:** `/home/mbentley/git/mbentley/t150_driver/`
 
 **Changes made:**
 - **hid-t150/hid-t150.h**: Added TMX device ID definitions
@@ -17,7 +17,7 @@
 **Status:** ✅ Installed via DKMS (version 1.0)
 
 ### 2. Installed TMX-Driver (Initialization Module)
-**Location:** `/home/mbentley/git/emtek995/TMX-driver/`
+**Location:** `/home/mbentley/git/mbentley/TMX-driver/`
 
 **Purpose:** Initializes TMX wheel from GIP mode (b67e) to FFB mode (b67f)
 
@@ -33,7 +33,7 @@
 
 **Every time you plug in the wheel, run:**
 ```bash
-sudo /home/mbentley/git/emtek995/TMX-driver/init-tmx.sh
+sudo /home/mbentley/git/mbentley/TMX-driver/tmx_init.sh
 ```
 
 This script will:
@@ -73,11 +73,11 @@ lsmod | grep -E "hid_t150|tmx_driver"
 ## Files Modified/Created
 
 **Modified (source code):**
-- `/home/mbentley/git/scarburato/t150_driver/hid-t150/hid-t150.h`
-- `/home/mbentley/git/scarburato/t150_driver/hid-t150/hid-t150.c`
+- `/home/mbentley/git/mbentley/t150_driver/hid-t150/hid-t150.h`
+- `/home/mbentley/git/mbentley/t150_driver/hid-t150/hid-t150.c`
 
 **Created (helper script):**
-- `/home/mbentley/git/emtek995/TMX-driver/init-tmx.sh`
+- `/home/mbentley/git/mbentley/TMX-driver/tmx_init.sh`
 
 **Installed (system):**
 - `/usr/src/t150-1.0/` (DKMS source)
